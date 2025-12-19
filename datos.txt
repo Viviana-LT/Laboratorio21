@@ -1,0 +1,4 @@
+Hola haciendo una prueba
+para copiarlo
+al archivo de
+llegada.txt
